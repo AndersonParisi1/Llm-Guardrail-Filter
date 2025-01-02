@@ -126,3 +126,6 @@ Five-framework security mapping. Kill switch. Behavioral baselines. Graceful deg
 - Plugin + Skill layered defense architecture.
 - OpenClaw Plugin SDK integration with CLI commands.
 - Workspace registration (AGENTS.md, TOOLS.md) for agent discovery.
+
+### v1.0.1 (2025-01-02)
+- Added extra unit assertions for boundary inputs.
