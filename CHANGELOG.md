@@ -129,3 +129,6 @@ Five-framework security mapping. Kill switch. Behavioral baselines. Graceful deg
 
 ### v1.0.1 (2025-01-02)
 - Added extra unit assertions for boundary inputs.
+
+### v1.0.2 (2025-01-14)
+- Improved latency summary calculations for diagnostic snapshots.
