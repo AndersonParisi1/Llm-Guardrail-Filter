@@ -135,3 +135,6 @@ Five-framework security mapping. Kill switch. Behavioral baselines. Graceful deg
 
 ### v1.0.3 (2025-01-15)
 - Handled trailing whitespace during payload normalization.
+
+### v1.0.4 (2025-01-21)
+- Refreshed baseline runtime settings in `config/defaults.json`.
