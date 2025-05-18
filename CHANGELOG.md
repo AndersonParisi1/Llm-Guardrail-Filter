@@ -144,3 +144,6 @@ Five-framework security mapping. Kill switch. Behavioral baselines. Graceful deg
 
 ### v1.0.6 (2025-04-16)
 - Stabilized timeout thresholds for slow upstream responses.
+
+### v1.0.7 (2025-05-18)
+- Cleaned up environment parsing fallbacks and defaults.
