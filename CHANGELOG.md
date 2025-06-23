@@ -153,3 +153,6 @@ Five-framework security mapping. Kill switch. Behavioral baselines. Graceful deg
 
 ### v1.0.9 (2025-06-16)
 - Refreshed baseline runtime settings in `config/defaults.json`.
+
+### v1.1.0 (2025-06-23)
+- Cleaned up environment parsing fallbacks and defaults.
