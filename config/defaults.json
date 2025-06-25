@@ -1,7 +1,7 @@
 {
   "service": "core-runtime",
-  "version": "1.0.3",
-  "timeout_ms": 20000,
+  "version": "1.0.4",
+  "timeout_ms": 15000,
   "max_retries": 3,
   "cache_ttl_sec": 300,
   "batch_size": 25,
