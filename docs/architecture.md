@@ -9,3 +9,6 @@
 
 ### Retry Strategy
 Prefer bounded exponential backoff with full jitter to avoid synchronized worker spikes during upstream degradation.
+
+### Cache Eviction
+Expired entries are purged lazily on reads and swept before reaching `max_items` capacity.
