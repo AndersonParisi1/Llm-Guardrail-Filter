@@ -12,3 +12,6 @@ Prefer bounded exponential backoff with full jitter to avoid synchronized worker
 
 ### Cache Eviction
 Expired entries are purged lazily on reads and swept before reaching `max_items` capacity.
+
+### Pagination Caps
+Enforce an upper page limit (`max_limit=100`) to keep memory footprint predictable under load.
