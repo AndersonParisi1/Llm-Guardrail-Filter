@@ -21,3 +21,6 @@ Process environment variables always override default values defined in `config/
 
 ### Shutdown Checklist
 Flush in-flight metrics snapshots and release local file locks before exiting worker loops.
+
+### Logging Conventions
+Emit UTC ISO-8601 timestamps with flat `key=value` context fields for easy log parsing.
