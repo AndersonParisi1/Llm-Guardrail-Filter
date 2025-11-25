@@ -1,6 +1,6 @@
 {
   "service": "core-runtime",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "timeout_ms": 12000,
   "max_retries": 3,
   "cache_ttl_sec": 240,
