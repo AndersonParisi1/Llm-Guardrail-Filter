@@ -106,3 +106,8 @@ def test_backoff_case_17():
 def test_backoff_case_18():
     val = compute_backoff(attempt=3, base=0.5, cap=20.0)
     assert 0.0 < val <= 20.0
+
+
+def test_backoff_case_19():
+    val = compute_backoff(attempt=5, base=0.5, cap=5.0)
+    assert 0.0 < val <= 5.0
