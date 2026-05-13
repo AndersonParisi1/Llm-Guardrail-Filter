@@ -210,3 +210,6 @@ Five-framework security mapping. Kill switch. Behavioral baselines. Graceful deg
 
 ### v1.2.8 (2026-04-15)
 - Improved latency summary calculations for diagnostic snapshots.
+
+### v1.2.9 (2026-05-13)
+- Clarified configuration notes and troubleshooting steps.
