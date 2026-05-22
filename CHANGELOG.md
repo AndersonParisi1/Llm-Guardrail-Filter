@@ -216,3 +216,6 @@ Five-framework security mapping. Kill switch. Behavioral baselines. Graceful deg
 
 ### v1.3.0 (2026-05-19)
 - Handled trailing whitespace during payload normalization.
+
+### v1.3.1 (2026-05-22)
+- Added extra unit assertions for boundary inputs.
