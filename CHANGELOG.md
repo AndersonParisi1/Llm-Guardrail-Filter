@@ -222,3 +222,6 @@ Five-framework security mapping. Kill switch. Behavioral baselines. Graceful deg
 
 ### v1.3.2 (2026-05-28)
 - Cleaned up environment parsing fallbacks and defaults.
+
+### v1.3.3 (2026-06-01)
+- Added extra unit assertions for boundary inputs.
