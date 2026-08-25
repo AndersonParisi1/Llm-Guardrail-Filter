@@ -243,3 +243,6 @@ Five-framework security mapping. Kill switch. Behavioral baselines. Graceful deg
 
 ### v1.3.9 (2026-08-13)
 - Reduced overhead during expired cache key sweeps.
+
+### v1.4.0 (2026-08-25)
+- Handled trailing whitespace during payload normalization.
