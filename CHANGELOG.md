@@ -255,3 +255,6 @@ Five-framework security mapping. Kill switch. Behavioral baselines. Graceful deg
 
 ### v1.4.3 (2026-11-18)
 - Stabilized timeout thresholds for slow upstream responses.
+
+### v1.4.4 (2026-11-30)
+- Stabilized timeout thresholds for slow upstream responses.
